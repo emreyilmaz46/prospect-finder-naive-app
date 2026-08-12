@@ -1,0 +1,24 @@
+{
+  "name": "prospect-finder-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "dev": "npm-run-all --parallel dev:client dev:server",
+    "build": "cd client && npm run build && cd ../server && npm run build",
+    "lint": "cd client && npm run lint && cd ../server && npm run lint",
+    "install-all": "cd client && npm install && cd ../server && npm install"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5"
+  },
+  "allowScripts": {
+    "better-sqlite3": true,
+    "puppeteer": true
+  }
+}

@@ -1,0 +1,24 @@
+// vercel.json - Place in root for monorepo deployment
+module.exports = {
+  builds: [
+    {
+      src: "client/package.json",
+      use: "@vercel/static-build",
+      config: {
+        distDir: "dist",
+        installArgs: "install --frozen-lockfile",
+        buildArgs: ["run build"]
+      }
+    }
+  ],
+  routes: [
+    {
+      src: "/api/(.*)",
+      dest: "server/src/index.js"
+    },
+    {
+      src: "/(.*)",
+      dest: "/client/dist/$1"
+    }
+  ]
+};

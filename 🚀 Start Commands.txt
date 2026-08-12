@@ -1,0 +1,19 @@
+🚀 Start Commands
+
+1. Backend (Express server)
+
+cd C:\opencode_projects\prospect-finder\server
+
+npm run dev
+# Or: node src/index.js
+
+2. Frontend (Vite dev server)
+
+cd C:\opencode_projects\prospect-finder\client
+
+npm run dev
+
+Or start both from the root:
+
+cd C:\opencode_projects\prospect-finder
+npm run dev

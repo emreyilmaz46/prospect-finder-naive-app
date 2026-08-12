@@ -1,0 +1,16 @@
+web:
+  build:
+    dockerfile: client/Dockerfile
+  command: npx serve -s dist
+  env:
+    - VITE_API_URL=https://prospect-finder-api.onrender.com/api
+
+services:
+  backend:
+    build:
+      dockerfile: server/Dockerfile
+    env:
+      - PORT=5000
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - SERPAPI_API_KEY=${SERPAPI_API_KEY}
+    plan: free

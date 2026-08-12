@@ -18,6 +18,7 @@ build/
 *.sqlite
 *.sqlite3
 database.sqlite
+server/src/database.sqlite*
 
 # Logs
 logs/
@@ -38,3 +39,9 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
+
+# PID files
+*.pid
+
+# Start commands
+Start Commands.txt
